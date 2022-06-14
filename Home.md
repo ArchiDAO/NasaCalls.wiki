@@ -7,3 +7,9 @@ https://www.youtube.com/watch?v=gQmiqmxJMtA
 
 Watch intro on Nasa XOSS MarsXR:
 https://vimeo.com/708250577
+
+The project seems a little unstable, but some people are sharing resources in discord. Like:
+https://www.youtube.com/watch?v=QS9EBqI0mb4
+https://drive.google.com/file/d/1j6qL0hYy5bp2Z7539VCrBLCFnjurk0j5/view
+
+

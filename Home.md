@@ -12,3 +12,7 @@ The project seems a little unstable, but some people are sharing resources in di
 https://www.youtube.com/watch?v=QS9EBqI0mb4
 https://drive.google.com/file/d/1j6qL0hYy5bp2Z7539VCrBLCFnjurk0j5/view?usp=sharing
 
+Mars station by Foster: https://www.dezeen.com/2015/09/25/foster-partners-concept-3d-printed-mars-habitat-robots-regolith/
+
+Ice dome on Mars: http://www.spacexarch.com/mars-ice-house
+

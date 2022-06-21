@@ -18,6 +18,7 @@ TO DO FOR EVERYBODY:
 Create an account in Speckle
 Downlod Speckle Manager (https://speckle-releases.netlify.app/)
 Add the connector for grasshopper (with rinho closed)
+
 2) 
 Open grasshopper and try to send some data to our NASA IS CALLING (TEST VERSION) stream
 ![image](https://user-images.githubusercontent.com/77370233/174842430-764d5530-e37b-440c-858f-29cf26fa0b22.png)

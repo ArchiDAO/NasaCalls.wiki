@@ -24,3 +24,6 @@ Open grasshopper and try to send some data to our NASA IS CALLING (TEST VERSION)
 ![image](https://user-images.githubusercontent.com/77370233/174842430-764d5530-e37b-440c-858f-29cf26fa0b22.png)
 This is how I sent a sphere to the stream.
 The 3D content can be viewed in the url = https://speckle.xyz/streams/265d27cfd3
+
+3)
+After sending some content, try to go bring stuff from the stream and let us know if it works ok

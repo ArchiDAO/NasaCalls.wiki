@@ -12,7 +12,7 @@ Let's keep it organized as:
 * Other branches - Everybody should have their own branche to start, until we figure/decide which way is the best to organize the model
 
 
-TO DO FOR EVERYBODY:
+# TO DO FOR EVERYBODY: #
 
 1)
 Create an account in Speckle

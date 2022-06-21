@@ -1,4 +1,4 @@
-SPECKLE - HOW TO USE IN OUR TEAM
+# SPECKLE - HOW TO USE IN OUR TEAM #
 
 Speckle is a server for 3D models created in multiple softwares.
 It is a repository, with the structure:

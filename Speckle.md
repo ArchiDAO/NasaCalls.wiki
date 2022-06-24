@@ -39,6 +39,7 @@ However when I try to send something to the stream, it throws an erroe: 1. T0: O
 ![image](https://user-images.githubusercontent.com/44833796/175492912-079d967b-862b-421e-8725-b87d59bdd9d5.png)
 ### I was able to send the geometry to my own stream however
 ![image](https://user-images.githubusercontent.com/44833796/175517477-3d497384-a7ab-4d06-9584-d15f84256501.png)
+Is it possible you have to somehow "allow" my account to send stuff to your stream? The streams are named by a relatively short url hash, so maybe there are some permissions for different account, otherwise one could "guess" someone's url hash and destroy the stream...
 
 
 

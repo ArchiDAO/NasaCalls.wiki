@@ -3,7 +3,7 @@ The greatest challenge in planning and designing Mars habitats is that anything 
 _"The cost estimates for transportation to Mars cover a large span. From extremely expensive (200 000$/kg) for one way scientific missions, to a more recent estimate of 130$/kg for the SpaceX Mars plans, and even less for future transportation systems(link)."_
 _https://marspedia.org/Cost_of_transportation#:~:text=The%20cost%20estimates%20for%20transportation,future%20transportation%20systems(link)._
 
-_It costs $783 000 to send one office chair to Mars. *A typical office chair weighs 6.6 pounds, and it cost 118.6k$ per pound to send a payload to Mars (An Atlas V 541 costs ~235M$)_
+_"It costs $783 000 to send one office chair to Mars. *A typical office chair weighs 6.6 pounds, and it cost 118.6k$ per pound to send a payload to Mars (An Atlas V 541 costs ~235M$)"_
 
 **Inflatables and regolith**
 

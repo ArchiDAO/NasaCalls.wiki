@@ -5,3 +5,4 @@ _https://marspedia.org/Cost_of_transportation#:~:text=The%20cost%20estimates%20f
 
 It might be super expensive, or not that much, but, taking materials from earth to mars also means leaving trash behind, or being able to bring back. Let's assume that local materials will always be better, when it comes to furniture.
 
+https://i.pinimg.com/736x/92/cc/16/92cc16e065c690f2e2ac91f42a4aab30--space-travel-space-exploration.jpg

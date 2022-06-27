@@ -9,4 +9,5 @@ _"It costs $783 000 to send one office chair to Mars. *A typical office chair we
 
 It might be super expensive, or not that much, but, taking materials from earth to mars also means leaving trash behind, or being able to bring back. Let's assume that local materials will always be better, when it comes to furniture.
 
+In interior renders we can easily spot details and materials that will most probably not be used there:
 ![image](https://user-images.githubusercontent.com/77370233/175986023-940041e3-f71e-4961-b79f-86f5fd6dc575.png)

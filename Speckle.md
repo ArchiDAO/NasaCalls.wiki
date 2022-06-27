@@ -32,14 +32,20 @@ After sending some content, try to go bring stuff from the stream and let us kno
 
 ---
 ## Šimon's take
+
 ### I was able to receive your nice sphere 
 It's NURBS by the way eventhough on the web it is displayed as mesh... Cool!
 ![image](https://user-images.githubusercontent.com/44833796/175492674-b9bfe612-c61a-41c9-a0ad-b80df387a259.png)
 However when I try to send something to the stream, it throws an erroe: 1. T0: One or more errors occurred.
 ![image](https://user-images.githubusercontent.com/44833796/175492912-079d967b-862b-421e-8725-b87d59bdd9d5.png)
+
 ### I was able to send the geometry to my own stream however
 ![image](https://user-images.githubusercontent.com/44833796/175517477-3d497384-a7ab-4d06-9584-d15f84256501.png)
 Is it possible you have to somehow "allow" my account to send stuff to your stream? The streams are named by a relatively short url hash, so maybe there are some permissions for different account, otherwise one could "guess" someone's url hash and destroy the stream...
+
+### I tried to invite Mehrzad to my channel
+![image](https://user-images.githubusercontent.com/44833796/175966067-9b469e0c-09fc-4a7c-ba6c-4646d84a1af2.png)
+But it didn't allow me. Maybe I still do not get how the streams work propely... :D
 
 
 

@@ -1,3 +1,3 @@
-## Train muscles
+## Physical health
 
 ## Mental health

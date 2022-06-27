@@ -16,3 +16,5 @@ Mars station by Foster: https://www.dezeen.com/2015/09/25/foster-partners-concep
 
 Ice dome on Mars: http://www.spacexarch.com/mars-ice-house
 
+Martian inflatable structure: https://www.dezeen.com/2017/01/17/nine-visions-lunar-architecture-moon-moontopia-competition/
+

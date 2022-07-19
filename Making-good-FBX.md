@@ -13,4 +13,4 @@
 
 ## Export as FBX
 - use these settings
-![image](https://user-images.githubusercontent.com/44833796/179747294-ab8dd02e-454a-4596-8bcd-6c82ce5f24cd.png)
+- ![image](https://user-images.githubusercontent.com/44833796/179747294-ab8dd02e-454a-4596-8bcd-6c82ce5f24cd.png)

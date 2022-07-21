@@ -29,5 +29,6 @@
 - export FBX
 
 This way the materials are kept and not overwritten by the first one. That means, we have a nice one object in UE5 which has some parts assigned to different materials -> Looks so much better! :D
-![Uploading image.png…]()
+![image](https://user-images.githubusercontent.com/44833796/180206344-c32e87e9-10a7-4282-b267-8d911fd63ecf.png)
+
 

@@ -14,11 +14,20 @@
 - If it is an object, move it so that the Rhino origin 0,0,0 is right below it (it helps with manipulation in UE5)
  
 ## Assign different materials to different objects
-- better than doing this in UE5
+- better than doing this in UE5 (it is harder than expected...)
 
 ## Make sure the normals are fine
 - Use the command Unify mesh normals
 
 ## Export as FBX
+- each object has one material and is not joined with other meshes
 - use these settings
 - ![image](https://user-images.githubusercontent.com/44833796/179747294-ab8dd02e-454a-4596-8bcd-6c82ce5f24cd.png)
+
+## Import it to Blender
+- select everything which should be one object
+- export FBX
+
+This way the materials are kept and not overwritten by the first one. That means, we have a nice one object in UE5 which has some parts assigned to different materials -> Looks so much better! :D
+![Uploading image.png…]()
+

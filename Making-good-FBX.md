@@ -27,8 +27,12 @@
 ## Import it to Blender
 - select everything which should be one object
 - export FBX
+![image](https://user-images.githubusercontent.com/44833796/180206566-f990c131-4559-4eb2-9771-ace83dd266f8.png)
+![image](https://user-images.githubusercontent.com/44833796/180206652-46173e65-48ae-494b-a0ad-18afd699c0f7.png)
 
 This way the materials are kept and not overwritten by the first one. That means, we have a nice one object in UE5 which has some parts assigned to different materials -> Looks so much better! :D
 ![image](https://user-images.githubusercontent.com/44833796/180206344-c32e87e9-10a7-4282-b267-8d911fd63ecf.png)
+
+
 
 

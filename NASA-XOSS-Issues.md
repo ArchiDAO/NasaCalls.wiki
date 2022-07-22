@@ -9,3 +9,8 @@ Again, no idea so far, but it seems there are some huuuuuge textures in the XOSS
 ## Exporting .exe file
 https://www.youtube.com/watch?v=BLXhZTK4HkY
 
+## Materials from Quixell
+It opens as this type of material, not a normal one...
+![image](https://user-images.githubusercontent.com/44833796/180169752-47d4198d-7f84-4be1-adf2-3a5f95b83d9a.png)
+
+
